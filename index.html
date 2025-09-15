@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | 3-column preview card component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-color: hsl(0, 0%, 95%);
+        font-size: 15px;
+        font-family: Cambria, Cochin, Georgia, Times, "Times New Roman",
+          serifewwww;
+      }
+      .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 600px;
+        height: 350px;
+        border-radius: 5px;
+        overflow: hidden;
+      }
+      .sedans {
+        width: 200px;
+        height: 350px;
+        display: flex;
+        justify-content: center;
+        padding-left: 25px;
+        flex-direction: column;
+        background-color: hsl(31, 77%, 52%);
+      }
+      .suvs {
+        width: 200px;
+        height: 350px;
+        display: flex;
+        justify-content: center;
+
+        flex-direction: column;
+        background-color: hsl(184, 100%, 22%);
+        padding-left: 25px;
+      }
+      .luxury {
+        width: 200px;
+        height: 350px;
+        display: flex;
+        justify-content: center;
+
+        flex-direction: column;
+        background-color: hsl(179, 100%, 13%);
+        padding-left: 25px;
+      }
+      h1 {
+        color: white;
+      }
+      p {
+        color: white;
+        font-size: small;
+      }
+      .car {
+        height: 35px;
+        width: 55px;
+      }
+      button {
+        margin-top: 45px;
+        border-radius: 50px;
+        width: 100px;
+        height: 30px;
+        background: none;
+
+        border-color: white;
+        color: white;
+        border: 2px solid;
+      }
+      button:hover {
+        background-color: rgba(255, 255, 255, 0.916);
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="sedans">
+        <img class="car" src="images/icon-sedans.svg" alt="car" />
+        <h1>SEDANS</h1>
+        <p>
+          Choose a sedan for its <br />affordability and excellent<br />
+          fuel economy.Ideal for <br />
+          cruising in the city or on<br />your next road trip.
+        </p>
+
+        <button>Learn More</button>
+      </div>
+
+      <div class="suvs">
+        <img class="car" src="images/icon-suvs.svg" alt="car" />
+        <h1>SUVs</h1>
+        <p>
+          Take an SUV for its spacious <br />interior, power, and
+          <br />versatility. Perfect for your <br />next family vacation and
+          <br />
+          off-road adventures.
+        </p>
+
+        <button>Learn More</button>
+      </div>
+      <div class="luxury">
+        <img class="car" src="images/icon-luxury.svg" alt="car" />
+        <h1>Luxury</h1>
+        <p>
+          Cruise in the best car brands<br />
+          without the bloated prices. <br />Enjoy the enhanced comfort <br />of
+          a luxury rental and arrive <br />in style.
+        </p>
+
+        <button class="button">Learn More</button>
+      </div>
+    </div>
+  </body>
+</html>
